@@ -2,6 +2,8 @@ const razorpay_client = require("../config/razorpay");
 const payment_model = require("../models/payment");
 
 const create_order = async (req, res) => {
+  console.log("Request body:", req.body);
+
   try {
     const amount_in_rupees = Number(req.body.amount);
     const currency_code = req.body.currency || "INR";
